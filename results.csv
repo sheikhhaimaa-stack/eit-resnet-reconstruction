@@ -1,0 +1,41 @@
+split,method,snr_db,cc_mean,cc_std,rie_mean,rie_std,n_seeds
+test,Tikhonov (identity prior),20,0.6920,,0.7304,,1
+test,Tikhonov (identity prior),30,0.7332,,0.6915,,1
+test,Tikhonov (identity prior),40,0.7504,,0.6819,,1
+test,Tikhonov (identity prior),60,0.7572,,0.6791,,1
+test,Tikhonov (NOSER prior),20,0.7882,,0.6423,,1
+test,Tikhonov (NOSER prior),30,0.8119,,0.6188,,1
+test,Tikhonov (NOSER prior),40,0.8230,,0.6112,,1
+test,Tikhonov (NOSER prior),60,0.8254,,0.6066,,1
+test,ResMLP, beta=0,20,0.8457,0.0005,0.5182,0.0008,3
+test,ResMLP, beta=0,30,0.8640,0.0002,0.4858,0.0003,3
+test,ResMLP, beta=0,40,0.8660,0.0002,0.4820,0.0003,3
+test,ResMLP, beta=0,60,0.8662,0.0002,0.4816,0.0003,3
+test,ResMLP + consistency (beta=0.01, noisy V),20,0.8267,0.0028,0.5504,0.0041,3
+test,ResMLP + consistency (beta=0.01, noisy V),30,0.8473,0.0023,0.5146,0.0035,3
+test,ResMLP + consistency (beta=0.01, noisy V),40,0.8496,0.0022,0.5105,0.0033,3
+test,ResMLP + consistency (beta=0.01, noisy V),60,0.8498,0.0022,0.5101,0.0033,3
+test,ResMLP + consistency (beta=0.01, CLEAN V, oracle),20,0.8267,0.0027,0.5503,0.0039,3
+test,ResMLP + consistency (beta=0.01, CLEAN V, oracle),30,0.8472,0.0023,0.5146,0.0035,3
+test,ResMLP + consistency (beta=0.01, CLEAN V, oracle),40,0.8495,0.0022,0.5105,0.0033,3
+test,ResMLP + consistency (beta=0.01, CLEAN V, oracle),60,0.8497,0.0022,0.5101,0.0033,3
+ood,Tikhonov (identity prior),20,0.6227,,0.7842,,1
+ood,Tikhonov (identity prior),30,0.6656,,0.7487,,1
+ood,Tikhonov (identity prior),40,0.6894,,0.7326,,1
+ood,Tikhonov (identity prior),60,0.7003,,0.7247,,1
+ood,Tikhonov (NOSER prior),20,0.7139,,0.7128,,1
+ood,Tikhonov (NOSER prior),30,0.7431,,0.6866,,1
+ood,Tikhonov (NOSER prior),40,0.7617,,0.6712,,1
+ood,Tikhonov (NOSER prior),60,0.7641,,0.6674,,1
+ood,ResMLP, beta=0,20,0.7735,0.0004,0.6191,0.0007,3
+ood,ResMLP, beta=0,30,0.7899,0.0003,0.5956,0.0003,3
+ood,ResMLP, beta=0,40,0.7915,0.0004,0.5932,0.0004,3
+ood,ResMLP, beta=0,60,0.7918,0.0003,0.5929,0.0004,3
+ood,ResMLP + consistency (beta=0.01, noisy V),20,0.7502,0.0034,0.6488,0.0039,3
+ood,ResMLP + consistency (beta=0.01, noisy V),30,0.7693,0.0031,0.6217,0.0034,3
+ood,ResMLP + consistency (beta=0.01, noisy V),40,0.7712,0.0031,0.6189,0.0034,3
+ood,ResMLP + consistency (beta=0.01, noisy V),60,0.7714,0.0031,0.6186,0.0034,3
+ood,ResMLP + consistency (beta=0.01, CLEAN V, oracle),20,0.7502,0.0034,0.6488,0.0039,3
+ood,ResMLP + consistency (beta=0.01, CLEAN V, oracle),30,0.7692,0.0031,0.6217,0.0035,3
+ood,ResMLP + consistency (beta=0.01, CLEAN V, oracle),40,0.7712,0.0031,0.6190,0.0034,3
+ood,ResMLP + consistency (beta=0.01, CLEAN V, oracle),60,0.7714,0.0031,0.6187,0.0034,3

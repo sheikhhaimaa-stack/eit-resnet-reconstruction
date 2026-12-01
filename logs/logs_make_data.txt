@@ -1,0 +1,3 @@
+in-distribution: (20000, 208) in 139s
+OOD: (2000, 208) in 153s
+saved data.npz  J (208, 400) pixels in mask 400

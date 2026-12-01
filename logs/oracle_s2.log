@@ -1,0 +1,23 @@
+  epoch   1/100 train loss 0.26187  val CC 0.436 RIE 1.212
+  epoch  11/100 train loss 0.00806  val CC 0.767 RIE 0.635
+  epoch  21/100 train loss 0.00591  val CC 0.804 RIE 0.580
+  epoch  31/100 train loss 0.00525  val CC 0.816 RIE 0.562
+  epoch  41/100 train loss 0.00496  val CC 0.824 RIE 0.551
+  epoch  51/100 train loss 0.00477  val CC 0.829 RIE 0.543
+  epoch  61/100 train loss 0.00455  val CC 0.834 RIE 0.535
+  epoch  71/100 train loss 0.00438  val CC 0.840 RIE 0.526
+  epoch  81/100 train loss 0.00426  val CC 0.844 RIE 0.519
+  epoch  91/100 train loss 0.00416  val CC 0.846 RIE 0.516
+  epoch 100/100 train loss 0.00413  val CC 0.847 RIE 0.515
+val SNR 20: CC 0.8260 RIE 0.5511
+val SNR 30: CC 0.8469 RIE 0.5148
+val SNR 40: CC 0.8491 RIE 0.5110
+val SNR 60: CC 0.8494 RIE 0.5105
+test SNR 20: CC 0.8266 RIE 0.5504
+test SNR 30: CC 0.8473 RIE 0.5144
+test SNR 40: CC 0.8495 RIE 0.5105
+test SNR 60: CC 0.8498 RIE 0.5101
+ood SNR 20: CC 0.7508 RIE 0.6480
+ood SNR 30: CC 0.7695 RIE 0.6213
+ood SNR 40: CC 0.7713 RIE 0.6187
+ood SNR 60: CC 0.7715 RIE 0.6184

@@ -1,0 +1,1 @@
+chosen beta: 0.01
